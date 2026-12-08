@@ -1,19 +1,18 @@
-
 body {
-    background-color: #eaf2f8;
+    background-color: #f3e8ff;
     font-family: Arial, sans-serif;
-    color: #333;
+    color: #3b245c;
     margin: 0;
     padding: 30px;
 }
 
 h1 {
-    color: #4169a1;
+    color: #7e3fb2;
     text-align: center;
 }
 
 h2 {
-    color: #527da8;
+    color: #9254c8;
 }
 
 p {
@@ -28,7 +27,7 @@ ul {
 }
 
 a {
-    color: #4169a1;
+    color: #8a45bd;
     font-weight: bold;
 }
 

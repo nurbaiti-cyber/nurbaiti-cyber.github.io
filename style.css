@@ -44,3 +44,8 @@ img {
 h1, h2, p, ul, a {
     text-align: center;
 }
+
+ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
